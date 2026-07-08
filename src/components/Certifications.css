@@ -1,0 +1,41 @@
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.cert-card {
+  padding: 28px;
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--c-gold);
+}
+
+.cert-card__icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(232, 176, 75, 0.12);
+  color: var(--c-gold);
+  margin-bottom: 16px;
+}
+
+.cert-card h3 {
+  font-size: 1.02rem;
+  color: var(--c-text);
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.cert-card p {
+  font-family: var(--f-mono);
+  font-size: 0.8rem;
+  color: var(--c-text-mute);
+}
+
+@media (max-width: 760px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}

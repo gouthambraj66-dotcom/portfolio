@@ -1,0 +1,46 @@
+.achv-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.achv-card {
+  padding: 26px 22px;
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.achv-card__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--grad-pitch);
+  color: #06120c;
+  margin-bottom: 18px;
+}
+
+.achv-card h3 {
+  font-size: 0.98rem;
+  color: var(--c-text);
+  margin-bottom: 8px;
+}
+
+.achv-card p {
+  font-size: 0.84rem;
+  color: var(--c-text-soft);
+  line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+  .achv-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .achv-grid {
+    grid-template-columns: 1fr;
+  }
+}
